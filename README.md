@@ -1,5 +1,7 @@
 # Claude Code Agent View: One Screen For Every Background Session
 
+![Claude Code Agent View](images/img1-hero.jpeg)
+
 Anthropic shipped **Agent View** in Claude Code `v2.1.139`. One command, `claude agents`, and you get a dashboard of every Claude Code session running on your machine.
 
 It is in research preview. It is also the most consequential UX change to Claude Code since subagents.
@@ -7,6 +9,8 @@ It is in research preview. It is also the most consequential UX change to Claude
 ***Dispatch many. Watch state. Step in only when needed.***
 
 ## What It Actually Is
+
+![Agent View dashboard](images/img2.jpeg)
 
 A terminal dashboard for **background Claude Code sessions**.
 
@@ -31,6 +35,8 @@ Subagents are an older, separate feature — custom agents defined in frontmatte
 
 Agent View is the dashboard **across** sessions.
 
+![Agent View vs subagents](images/img3.png)
+
 | Name | What it is | How you invoke it |
 |---|---|---|
 | Agent View | Dashboard for background sessions | `claude agents` (shell) |
@@ -39,6 +45,8 @@ Agent View is the dashboard **across** sessions.
 Same word, two layers. Worth being precise.
 
 ## Why It Matters
+
+![Why Agent View matters](images/img4.png)
 
 For months the answer to "run agents in parallel" has been: open more terminals, juggle tmux panes, lose track of which session is blocked on what.
 
@@ -73,6 +81,8 @@ Try this end-to-end. Five minutes.
 claude agents
 ```
 
+![Empty Agent View dashboard](images/img5.png)
+
 You land on an empty dashboard. Header shows your Claude Code version, current model, working directory, and a session counter.
 
 ### Step 2 — Dispatch Three Sessions In Parallel
@@ -93,11 +103,17 @@ read README.md and rewrite the Quickstart section to be more concise
 list every TODO and FIXME comment grouped by file
 ```
 
+![Three parallel sessions](images/img6.png)
+
 Three rows appear. Each becomes its own background process with its own worktree.
 
 ***Each prompt is a new session. Not a follow-up to the previous one.***
 
+![Parallel sessions in action](images/img7.gif)
+
 ### Step 3 — Peek Without Attaching
+
+![Peek panel](images/img8.png)
 
 Arrow-key to a row, press `Space`. A peek panel shows the most recent output or the question the session is blocked on.
 
